@@ -1,0 +1,130 @@
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 2
+T001 | Learn Python | High | 20-12-2026 | Pending
+T002 | Study DSA | Medium | 21-12-2026 | Completed
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 1
+Enter task: Goto gym
+Enter priority (High/Medium/Low): Medium
+Enter due date (DD-MM-YYYY): 19-12-2026
+Task added successfully!
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 2
+T001 | Learn Python | High | 20-12-2026 | Pending
+T002 | Study DSA | Medium | 21-12-2026 | Completed
+T003 | Goto gym | Medium | 19-12-2026 | Pending
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 1
+Enter task: go to shop
+Enter priority (High/Medium/Low): High
+Enter due date (DD-MM-YYYY): 20-12-2026
+Task added successfully!
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 2
+T001 | Learn Python | High | 20-12-2026 | Pending
+T002 | Study DSA | Medium | 21-12-2026 | Completed
+T003 | Goto gym | Medium | 19-12-2026 | Pending
+T004 | go to shop | High | 20-12-2026 | Pending
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 3
+Enter task ID: T004
+Task completed!
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 2
+T001 | Learn Python | High | 20-12-2026 | Pending
+T002 | Study DSA | Medium | 21-12-2026 | Completed
+T003 | Goto gym | Medium | 19-12-2026 | Pending
+T004 | go to shop | High | 20-12-2026 | Completed
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 4
+Enter task ID: T004
+Task deleted!
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 2
+T001 | Learn Python | High | 20-12-2026 | Pending
+T002 | Study DSA | Medium | 21-12-2026 | Completed
+T003 | Goto gym | Medium | 19-12-2026 | Pending
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 5
+Total tasks: 3
+Completed: 1
+Pending: 2
+
+--- TO-DO LIST MANAGER ---
+1. Add Task
+2. Display Tasks
+3. Complete Task
+4. Delete Task
+5. Summary
+0. Exit
+Enter choice: 0
+Thank you!
